@@ -5,3 +5,10 @@ db.sqlite3
 .env
 .idea/
 .vscode/
+
+# 本地 AI 工具 / 编辑器元数据
+.workbuddy/
+.codebuddy/
+.cursor/
+.github/copilot*
+*.code-workspace
